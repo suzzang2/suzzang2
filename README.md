@@ -56,66 +56,6 @@
 
 <br/>
 
-<h3>I can use...</h3>
-
-**WEB** <br/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white"/>
-<img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=REACT&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=JAVASCRIPT&logoColor=black"/>
-<img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=TYPESCRIPT&logoColor=white"/>
-<img src="https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=VITE&logoColor=white"/>
-<br>
-
-**MOBILE** <br/>
-<img src="https://img.shields.io/badge/ReactNative-222222?style=for-the-badge&logo=React&logoColor=white"/>
-<img src="https://img.shields.io/badge/KOTLIN-7F52FF?style=for-the-badge&logo=KOTLIN&logoColor=white"/>
-<br>
-
-**BACKEND / DB** <br/>
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=NODEDOTJS&logoColor=white"/>
-<img src="https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge&logo=EXPRESS&logoColor=white"/>
-<img src="https://img.shields.io/badge/MARIADB-003545?style=for-the-badge&logo=MARIADB&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=AMAZONWEBSERVICES&logoColor=white"/>
-<br>
-
-**DATA ANALYSIS / AI** <br/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=PYTHON&logoColor=white"/>
-<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=NUMPY&logoColor=white"/>
-<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=PANDAS&logoColor=white"/>
-<img src="https://img.shields.io/badge/SCIKIT LEARN-013243?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<br>
-
-**OTHERS** <br/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white"/>  <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<br>
-
-**TOOLS** <br/>
-<img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=FIGMA&logoColor=white"/>
-<img src="https://img.shields.io/badge/NOTION-000000?style=for-the-badge&logo=NOTION&logoColor=white"/>
-<img src="https://img.shields.io/badge/SLACK-4A154B?style=for-the-badge&logo=SLACK&logoColor=white"/>
-<img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=DISCORD&logoColor=white"/>
-<br/>
-
-<h3>Certificates & Languages</h3>
-
-| WHAT | DETAIL |
-| ------------ | ------------- |
-| TOEIC | 945 (2024.12) |
-| OPIc (English) | AL (2026.09) |
-| ADsP (Advisory Data Analytics Professional) | Passed (2025.03) |
-| Languages | Korean (native), English (fluent), Japanese (conversational), German (basic) |
-
-<br/>
- 
-<h3>Interested in...</h3>
-
-<img src="https://img.shields.io/badge/SWIFT-F05138?style=for-the-badge&logo=SWIFT&logoColor=white"/>
-<img src="https://img.shields.io/badge/ADOBE PHOTOSHOP-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/ADOBE PREMIER PRO-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white"/>
-
-<br/>
-<br/>
 
 ![Suzzang's GitHub stats](https://github-readme-stats.vercel.app/api?username=suzzang2&theme=swift&show_icons=true&rank_icon=github)
 
